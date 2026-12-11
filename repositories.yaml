@@ -7047,6 +7047,8 @@ categories:
             description: "Searches Google News and sorts articles by topic"
           - url: https://github.com/kwp-lab/rss-reader-mcp
             description: "MCP server for RSS feed aggregation and article content extraction"
+          - url: https://github.com/aidrivelab/ai-news-mcp
+            description: "8 read-only tools for AI industry news, no auth"
       - name: Web Search Engines
         repos:
           - url: https://github.com/Aas-ee/open-webSearch
